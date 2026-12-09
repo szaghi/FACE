@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="775" height="405" viewBox="0 0 775 405" role="img" aria-label="call styles_samples">
+<title>call styles_samples</title>
+<rect x="0.5" y="0.5" width="774" height="404" rx="8" fill="#141820" stroke="#222831"/>
+<path d="M0.5 32V8.5a8 8 0 0 1 8-8h758a8 8 0 0 1 8 8V32z" fill="#0a0d11" stroke="#222831"/>
+<circle cx="18" cy="16" r="6" fill="#ff8a70"/><circle cx="38" cy="16" r="6" fill="#b5cc4a"/><circle cx="58" cy="16" r="6" fill="#e8b53e"/>
+<text x="387.5" y="21" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#a9b1bb">call styles_samples</text>
+<rect x="740.4" y="82" width="8.4" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="101" width="8.4" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="120" width="8.4" height="19" fill="#f27fb2"/>
+<rect x="538.8" y="139" width="142.8" height="19" fill="#e8ecf0"/>
+<rect x="740.4" y="139" width="8.4" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="158" width="8.4" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="177" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="196" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="215" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="234" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="253" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="272" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="291" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="310" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="329" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="348" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="740.4" y="367" width="16.8" height="19" fill="#f27fb2"/>
+<text font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8ecf0" xml:space="preserve">
+<tspan x="18" y="59" fill="#ff8a70">$</tspan><tspan x="26.4" y="59"> ./styles</tspan>
+<tspan x="18.0" y="78" fill="#f6b1a3">Styles samples</tspan>
+<tspan x="18.0" y="97">  colorize(&quot;BOLD_ON          &quot;, style=&quot;BOLD_ON          &quot;) =&gt; </tspan>
+<tspan x="538.8" y="97" font-weight="600">BOLD_ON          </tspan>
+<tspan x="681.6" y="97"> code: </tspan>
+<tspan x="740.4" y="97" fill="#141820">1</tspan>
+<tspan x="18.0" y="116">  colorize(&quot;ITALICS_ON       &quot;, style=&quot;ITALICS_ON       &quot;) =&gt; </tspan>
+<tspan x="538.8" y="116" font-style="italic">ITALICS_ON       </tspan>
+<tspan x="681.6" y="116"> code: </tspan>
+<tspan x="740.4" y="116" fill="#141820">3</tspan>
+<tspan x="18.0" y="135">  colorize(&quot;UNDERLINE_ON     &quot;, style=&quot;UNDERLINE_ON     &quot;) =&gt; </tspan>
+<tspan x="538.8" y="135">UNDERLINE_ON     </tspan>
+<tspan x="681.6" y="135"> code: </tspan>
+<tspan x="740.4" y="135" fill="#141820">4</tspan>
+<tspan x="18.0" y="154">  colorize(&quot;INVERSE_ON       &quot;, style=&quot;INVERSE_ON       &quot;) =&gt; </tspan>
+<tspan x="538.8" y="154" fill="#141820">INVERSE_ON       </tspan>
+<tspan x="681.6" y="154"> code: </tspan>
+<tspan x="740.4" y="154" fill="#141820">7</tspan>
+<tspan x="18.0" y="173">  colorize(&quot;STRIKETHROUGH_ON &quot;, style=&quot;STRIKETHROUGH_ON &quot;) =&gt; </tspan>
+<tspan x="538.8" y="173">STRIKETHROUGH_ON </tspan>
+<tspan x="681.6" y="173"> code: </tspan>
+<tspan x="740.4" y="173" fill="#141820">9</tspan>
+<tspan x="18.0" y="192">  colorize(&quot;BOLD_OFF         &quot;, style=&quot;BOLD_OFF         &quot;) =&gt; BOLD_OFF          code: </tspan>
+<tspan x="740.4" y="192" fill="#141820">22</tspan>
+<tspan x="18.0" y="211">  colorize(&quot;ITALICS_OFF      &quot;, style=&quot;ITALICS_OFF      &quot;) =&gt; ITALICS_OFF       code: </tspan>
+<tspan x="740.4" y="211" fill="#141820">23</tspan>
+<tspan x="18.0" y="230">  colorize(&quot;UNDERLINE_OFF    &quot;, style=&quot;UNDERLINE_OFF    &quot;) =&gt; UNDERLINE_OFF     code: </tspan>
+<tspan x="740.4" y="230" fill="#141820">24</tspan>
+<tspan x="18.0" y="249">  colorize(&quot;INVERSE_OFF      &quot;, style=&quot;INVERSE_OFF      &quot;) =&gt; INVERSE_OFF       code: </tspan>
+<tspan x="740.4" y="249" fill="#141820">27</tspan>
+<tspan x="18.0" y="268">  colorize(&quot;STRIKETHROUGH_OFF&quot;, style=&quot;STRIKETHROUGH_OFF&quot;) =&gt; STRIKETHROUGH_OFF code: </tspan>
+<tspan x="740.4" y="268" fill="#141820">29</tspan>
+<tspan x="18.0" y="287">  colorize(&quot;FRAMED_ON        &quot;, style=&quot;FRAMED_ON        &quot;) =&gt; </tspan>
+<tspan x="538.8" y="287">FRAMED_ON        </tspan>
+<tspan x="681.6" y="287"> code: </tspan>
+<tspan x="740.4" y="287" fill="#141820">51</tspan>
+<tspan x="18.0" y="306">  colorize(&quot;ENCIRCLED_ON     &quot;, style=&quot;ENCIRCLED_ON     &quot;) =&gt; </tspan>
+<tspan x="538.8" y="306">ENCIRCLED_ON     </tspan>
+<tspan x="681.6" y="306"> code: </tspan>
+<tspan x="740.4" y="306" fill="#141820">52</tspan>
+<tspan x="18.0" y="325">  colorize(&quot;OVERLINED_ON     &quot;, style=&quot;OVERLINED_ON     &quot;) =&gt; </tspan>
+<tspan x="538.8" y="325">OVERLINED_ON     </tspan>
+<tspan x="681.6" y="325"> code: </tspan>
+<tspan x="740.4" y="325" fill="#141820">53</tspan>
+<tspan x="18.0" y="344">  colorize(&quot;FRAMED_OFF       &quot;, style=&quot;FRAMED_OFF       &quot;) =&gt; FRAMED_OFF        code: </tspan>
+<tspan x="740.4" y="344" fill="#141820">54</tspan>
+<tspan x="18.0" y="363">  colorize(&quot;ENCIRCLED_OFF    &quot;, style=&quot;ENCIRCLED_OFF    &quot;) =&gt; ENCIRCLED_OFF     code: </tspan>
+<tspan x="740.4" y="363" fill="#141820">54</tspan>
+<tspan x="18.0" y="382">  colorize(&quot;OVERLINED_OFF    &quot;, style=&quot;OVERLINED_OFF    &quot;) =&gt; OVERLINED_OFF     code: </tspan>
+<tspan x="740.4" y="382" fill="#141820">55</tspan>
+</text>
+<rect x="538.8" y="138" width="142.8" height="1" fill="#e8ecf0"/>
+<rect x="538.8" y="169" width="142.8" height="1" fill="#e8ecf0"/>
+<rect x="537.3" y="272.5" width="145.8" height="17" rx="0" fill="none" stroke="#e8ecf0"/>
+<rect x="537.3" y="291.5" width="145.8" height="17" rx="8.5" fill="none" stroke="#e8ecf0"/>
+<rect x="538.8" y="312" width="142.8" height="1" fill="#e8ecf0"/>
+</svg>

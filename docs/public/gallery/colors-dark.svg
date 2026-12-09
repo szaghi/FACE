@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="758" height="766" viewBox="0 0 758 766" role="img" aria-label="call colors_samples">
+<title>call colors_samples</title>
+<rect x="0.5" y="0.5" width="757" height="765" rx="8" fill="#141820" stroke="#222831"/>
+<path d="M0.5 32V8.5a8 8 0 0 1 8-8h741a8 8 0 0 1 8 8V32z" fill="#0a0d11" stroke="#222831"/>
+<circle cx="18" cy="16" r="6" fill="#ff8a70"/><circle cx="38" cy="16" r="6" fill="#b5cc4a"/><circle cx="58" cy="16" r="6" fill="#e8b53e"/>
+<text x="379.0" y="21" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#a9b1bb">call colors_samples</text>
+<rect x="715.2" y="82" width="16.8" height="19" fill="#222831"/>
+<rect x="715.2" y="101" width="16.8" height="19" fill="#ff8a70"/>
+<rect x="715.2" y="120" width="16.8" height="19" fill="#b5cc4a"/>
+<rect x="715.2" y="139" width="16.8" height="19" fill="#e8b53e"/>
+<rect x="715.2" y="158" width="16.8" height="19" fill="#7fb0ff"/>
+<rect x="715.2" y="177" width="16.8" height="19" fill="#f27fb2"/>
+<rect x="715.2" y="196" width="16.8" height="19" fill="#5fd0c2"/>
+<rect x="715.2" y="215" width="16.8" height="19" fill="#a9b1bb"/>
+<rect x="715.2" y="234" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="715.2" y="253" width="16.8" height="19" fill="#8b949e"/>
+<rect x="715.2" y="272" width="16.8" height="19" fill="#f6b1a3"/>
+<rect x="715.2" y="291" width="16.8" height="19" fill="#c9d98c"/>
+<rect x="715.2" y="310" width="16.8" height="19" fill="#e8cb85"/>
+<rect x="715.2" y="329" width="16.8" height="19" fill="#a9c8f9"/>
+<rect x="715.2" y="348" width="16.8" height="19" fill="#eeabcb"/>
+<rect x="715.2" y="367" width="16.8" height="19" fill="#96dbd4"/>
+<rect x="715.2" y="386" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="424" width="126.0" height="19" fill="#222831"/>
+<rect x="715.2" y="424" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="443" width="126.0" height="19" fill="#ff8a70"/>
+<rect x="715.2" y="443" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="462" width="126.0" height="19" fill="#b5cc4a"/>
+<rect x="715.2" y="462" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="481" width="126.0" height="19" fill="#e8b53e"/>
+<rect x="715.2" y="481" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="500" width="126.0" height="19" fill="#7fb0ff"/>
+<rect x="715.2" y="500" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="519" width="126.0" height="19" fill="#f27fb2"/>
+<rect x="715.2" y="519" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="538" width="126.0" height="19" fill="#5fd0c2"/>
+<rect x="715.2" y="538" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="557" width="126.0" height="19" fill="#a9b1bb"/>
+<rect x="715.2" y="557" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="715.2" y="576" width="16.8" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="595" width="126.0" height="19" fill="#8b949e"/>
+<rect x="715.2" y="595" width="25.2" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="614" width="126.0" height="19" fill="#f6b1a3"/>
+<rect x="715.2" y="614" width="25.2" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="633" width="126.0" height="19" fill="#c9d98c"/>
+<rect x="715.2" y="633" width="25.2" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="652" width="126.0" height="19" fill="#e8cb85"/>
+<rect x="715.2" y="652" width="25.2" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="671" width="126.0" height="19" fill="#a9c8f9"/>
+<rect x="715.2" y="671" width="25.2" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="690" width="126.0" height="19" fill="#eeabcb"/>
+<rect x="715.2" y="690" width="25.2" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="709" width="126.0" height="19" fill="#96dbd4"/>
+<rect x="715.2" y="709" width="25.2" height="19" fill="#e8ecf0"/>
+<rect x="530.4" y="728" width="126.0" height="19" fill="#e8ecf0"/>
+<rect x="715.2" y="728" width="25.2" height="19" fill="#e8ecf0"/>
+<text font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8ecf0" xml:space="preserve">
+<tspan x="18" y="59" fill="#ff8a70">$</tspan><tspan x="26.4" y="59"> ./colors</tspan>
+<tspan x="18.0" y="78" fill="#f6b1a3">Foreground colors samples</tspan>
+<tspan x="18.0" y="97">  colorize(&quot;BLACK          &quot;, color_fg=&quot;BLACK          &quot;) =&gt; </tspan>
+<tspan x="530.4" y="97" fill="#222831">BLACK          </tspan>
+<tspan x="656.4" y="97"> code: </tspan>
+<tspan x="715.2" y="97" fill="#141820">30</tspan>
+<tspan x="18.0" y="116">  colorize(&quot;RED            &quot;, color_fg=&quot;RED            &quot;) =&gt; </tspan>
+<tspan x="530.4" y="116" fill="#ff8a70">RED            </tspan>
+<tspan x="656.4" y="116"> code: </tspan>
+<tspan x="715.2" y="116" fill="#141820">31</tspan>
+<tspan x="18.0" y="135">  colorize(&quot;GREEN          &quot;, color_fg=&quot;GREEN          &quot;) =&gt; </tspan>
+<tspan x="530.4" y="135" fill="#b5cc4a">GREEN          </tspan>
+<tspan x="656.4" y="135"> code: </tspan>
+<tspan x="715.2" y="135" fill="#141820">32</tspan>
+<tspan x="18.0" y="154">  colorize(&quot;YELLOW         &quot;, color_fg=&quot;YELLOW         &quot;) =&gt; </tspan>
+<tspan x="530.4" y="154" fill="#e8b53e">YELLOW         </tspan>
+<tspan x="656.4" y="154"> code: </tspan>
+<tspan x="715.2" y="154" fill="#141820">33</tspan>
+<tspan x="18.0" y="173">  colorize(&quot;BLUE           &quot;, color_fg=&quot;BLUE           &quot;) =&gt; </tspan>
+<tspan x="530.4" y="173" fill="#7fb0ff">BLUE           </tspan>
+<tspan x="656.4" y="173"> code: </tspan>
+<tspan x="715.2" y="173" fill="#141820">34</tspan>
+<tspan x="18.0" y="192">  colorize(&quot;MAGENTA        &quot;, color_fg=&quot;MAGENTA        &quot;) =&gt; </tspan>
+<tspan x="530.4" y="192" fill="#f27fb2">MAGENTA        </tspan>
+<tspan x="656.4" y="192"> code: </tspan>
+<tspan x="715.2" y="192" fill="#141820">35</tspan>
+<tspan x="18.0" y="211">  colorize(&quot;CYAN           &quot;, color_fg=&quot;CYAN           &quot;) =&gt; </tspan>
+<tspan x="530.4" y="211" fill="#5fd0c2">CYAN           </tspan>
+<tspan x="656.4" y="211"> code: </tspan>
+<tspan x="715.2" y="211" fill="#141820">36</tspan>
+<tspan x="18.0" y="230">  colorize(&quot;WHITE          &quot;, color_fg=&quot;WHITE          &quot;) =&gt; </tspan>
+<tspan x="530.4" y="230" fill="#a9b1bb">WHITE          </tspan>
+<tspan x="656.4" y="230"> code: </tspan>
+<tspan x="715.2" y="230" fill="#141820">37</tspan>
+<tspan x="18.0" y="249">  colorize(&quot;DEFAULT        &quot;, color_fg=&quot;DEFAULT        &quot;) =&gt; DEFAULT         code: </tspan>
+<tspan x="715.2" y="249" fill="#141820">39</tspan>
+<tspan x="18.0" y="268">  colorize(&quot;BLACK_INTENSE  &quot;, color_fg=&quot;BLACK_INTENSE  &quot;) =&gt; </tspan>
+<tspan x="530.4" y="268" fill="#8b949e">BLACK_INTENSE  </tspan>
+<tspan x="656.4" y="268"> code: </tspan>
+<tspan x="715.2" y="268" fill="#141820">90</tspan>
+<tspan x="18.0" y="287">  colorize(&quot;RED_INTENSE    &quot;, color_fg=&quot;RED_INTENSE    &quot;) =&gt; </tspan>
+<tspan x="530.4" y="287" fill="#f6b1a3">RED_INTENSE    </tspan>
+<tspan x="656.4" y="287"> code: </tspan>
+<tspan x="715.2" y="287" fill="#141820">91</tspan>
+<tspan x="18.0" y="306">  colorize(&quot;GREEN_INTENSE  &quot;, color_fg=&quot;GREEN_INTENSE  &quot;) =&gt; </tspan>
+<tspan x="530.4" y="306" fill="#c9d98c">GREEN_INTENSE  </tspan>
+<tspan x="656.4" y="306"> code: </tspan>
+<tspan x="715.2" y="306" fill="#141820">92</tspan>
+<tspan x="18.0" y="325">  colorize(&quot;YELLOW_INTENSE &quot;, color_fg=&quot;YELLOW_INTENSE &quot;) =&gt; </tspan>
+<tspan x="530.4" y="325" fill="#e8cb85">YELLOW_INTENSE </tspan>
+<tspan x="656.4" y="325"> code: </tspan>
+<tspan x="715.2" y="325" fill="#141820">93</tspan>
+<tspan x="18.0" y="344">  colorize(&quot;BLUE_INTENSE   &quot;, color_fg=&quot;BLUE_INTENSE   &quot;) =&gt; </tspan>
+<tspan x="530.4" y="344" fill="#a9c8f9">BLUE_INTENSE   </tspan>
+<tspan x="656.4" y="344"> code: </tspan>
+<tspan x="715.2" y="344" fill="#141820">94</tspan>
+<tspan x="18.0" y="363">  colorize(&quot;MAGENTA_INTENSE&quot;, color_fg=&quot;MAGENTA_INTENSE&quot;) =&gt; </tspan>
+<tspan x="530.4" y="363" fill="#eeabcb">MAGENTA_INTENSE</tspan>
+<tspan x="656.4" y="363"> code: </tspan>
+<tspan x="715.2" y="363" fill="#141820">95</tspan>
+<tspan x="18.0" y="382">  colorize(&quot;CYAN_INTENSE   &quot;, color_fg=&quot;CYAN_INTENSE   &quot;) =&gt; </tspan>
+<tspan x="530.4" y="382" fill="#96dbd4">CYAN_INTENSE   </tspan>
+<tspan x="656.4" y="382"> code: </tspan>
+<tspan x="715.2" y="382" fill="#141820">96</tspan>
+<tspan x="18.0" y="401">  colorize(&quot;WHITE_INTENSE  &quot;, color_fg=&quot;WHITE_INTENSE  &quot;) =&gt; </tspan>
+<tspan x="530.4" y="401">WHITE_INTENSE  </tspan>
+<tspan x="656.4" y="401"> code: </tspan>
+<tspan x="715.2" y="401" fill="#141820">97</tspan>
+<tspan x="18.0" y="420" fill="#f6b1a3">Background colors samples</tspan>
+<tspan x="18.0" y="439">  colorize(&quot;BLACK          &quot;, color_bg=&quot;BLACK          &quot;) =&gt; </tspan>
+<tspan x="530.4" y="439">BLACK          </tspan>
+<tspan x="656.4" y="439"> code: </tspan>
+<tspan x="715.2" y="439" fill="#222831">40</tspan>
+<tspan x="18.0" y="458">  colorize(&quot;RED            &quot;, color_bg=&quot;RED            &quot;) =&gt; </tspan>
+<tspan x="530.4" y="458">RED            </tspan>
+<tspan x="656.4" y="458"> code: </tspan>
+<tspan x="715.2" y="458" fill="#ff8a70">41</tspan>
+<tspan x="18.0" y="477">  colorize(&quot;GREEN          &quot;, color_bg=&quot;GREEN          &quot;) =&gt; </tspan>
+<tspan x="530.4" y="477">GREEN          </tspan>
+<tspan x="656.4" y="477"> code: </tspan>
+<tspan x="715.2" y="477" fill="#b5cc4a">42</tspan>
+<tspan x="18.0" y="496">  colorize(&quot;YELLOW         &quot;, color_bg=&quot;YELLOW         &quot;) =&gt; </tspan>
+<tspan x="530.4" y="496">YELLOW         </tspan>
+<tspan x="656.4" y="496"> code: </tspan>
+<tspan x="715.2" y="496" fill="#e8b53e">43</tspan>
+<tspan x="18.0" y="515">  colorize(&quot;BLUE           &quot;, color_bg=&quot;BLUE           &quot;) =&gt; </tspan>
+<tspan x="530.4" y="515">BLUE           </tspan>
+<tspan x="656.4" y="515"> code: </tspan>
+<tspan x="715.2" y="515" fill="#7fb0ff">44</tspan>
+<tspan x="18.0" y="534">  colorize(&quot;MAGENTA        &quot;, color_bg=&quot;MAGENTA        &quot;) =&gt; </tspan>
+<tspan x="530.4" y="534">MAGENTA        </tspan>
+<tspan x="656.4" y="534"> code: </tspan>
+<tspan x="715.2" y="534" fill="#f27fb2">45</tspan>
+<tspan x="18.0" y="553">  colorize(&quot;CYAN           &quot;, color_bg=&quot;CYAN           &quot;) =&gt; </tspan>
+<tspan x="530.4" y="553">CYAN           </tspan>
+<tspan x="656.4" y="553"> code: </tspan>
+<tspan x="715.2" y="553" fill="#5fd0c2">46</tspan>
+<tspan x="18.0" y="572">  colorize(&quot;WHITE          &quot;, color_bg=&quot;WHITE          &quot;) =&gt; </tspan>
+<tspan x="530.4" y="572">WHITE          </tspan>
+<tspan x="656.4" y="572"> code: </tspan>
+<tspan x="715.2" y="572" fill="#a9b1bb">47</tspan>
+<tspan x="18.0" y="591">  colorize(&quot;DEFAULT        &quot;, color_bg=&quot;DEFAULT        &quot;) =&gt; DEFAULT         code: </tspan>
+<tspan x="715.2" y="591" fill="#141820">49</tspan>
+<tspan x="18.0" y="610">  colorize(&quot;BLACK_INTENSE  &quot;, color_bg=&quot;BLACK_INTENSE  &quot;) =&gt; </tspan>
+<tspan x="530.4" y="610">BLACK_INTENSE  </tspan>
+<tspan x="656.4" y="610"> code: </tspan>
+<tspan x="715.2" y="610" fill="#8b949e">100</tspan>
+<tspan x="18.0" y="629">  colorize(&quot;RED_INTENSE    &quot;, color_bg=&quot;RED_INTENSE    &quot;) =&gt; </tspan>
+<tspan x="530.4" y="629">RED_INTENSE    </tspan>
+<tspan x="656.4" y="629"> code: </tspan>
+<tspan x="715.2" y="629" fill="#f6b1a3">101</tspan>
+<tspan x="18.0" y="648">  colorize(&quot;GREEN_INTENSE  &quot;, color_bg=&quot;GREEN_INTENSE  &quot;) =&gt; </tspan>
+<tspan x="530.4" y="648">GREEN_INTENSE  </tspan>
+<tspan x="656.4" y="648"> code: </tspan>
+<tspan x="715.2" y="648" fill="#c9d98c">102</tspan>
+<tspan x="18.0" y="667">  colorize(&quot;YELLOW_INTENSE &quot;, color_bg=&quot;YELLOW_INTENSE &quot;) =&gt; </tspan>
+<tspan x="530.4" y="667">YELLOW_INTENSE </tspan>
+<tspan x="656.4" y="667"> code: </tspan>
+<tspan x="715.2" y="667" fill="#e8cb85">103</tspan>
+<tspan x="18.0" y="686">  colorize(&quot;BLUE_INTENSE   &quot;, color_bg=&quot;BLUE_INTENSE   &quot;) =&gt; </tspan>
+<tspan x="530.4" y="686">BLUE_INTENSE   </tspan>
+<tspan x="656.4" y="686"> code: </tspan>
+<tspan x="715.2" y="686" fill="#a9c8f9">104</tspan>
+<tspan x="18.0" y="705">  colorize(&quot;MAGENTA_INTENSE&quot;, color_bg=&quot;MAGENTA_INTENSE&quot;) =&gt; </tspan>
+<tspan x="530.4" y="705">MAGENTA_INTENSE</tspan>
+<tspan x="656.4" y="705"> code: </tspan>
+<tspan x="715.2" y="705" fill="#eeabcb">105</tspan>
+<tspan x="18.0" y="724">  colorize(&quot;CYAN_INTENSE   &quot;, color_bg=&quot;CYAN_INTENSE   &quot;) =&gt; </tspan>
+<tspan x="530.4" y="724">CYAN_INTENSE   </tspan>
+<tspan x="656.4" y="724"> code: </tspan>
+<tspan x="715.2" y="724" fill="#96dbd4">106</tspan>
+<tspan x="18.0" y="743">  colorize(&quot;WHITE_INTENSE  &quot;, color_bg=&quot;WHITE_INTENSE  &quot;) =&gt; </tspan>
+<tspan x="530.4" y="743">WHITE_INTENSE  </tspan>
+<tspan x="656.4" y="743"> code: </tspan>
+<tspan x="715.2" y="743">107</tspan>
+</text>
+</svg>

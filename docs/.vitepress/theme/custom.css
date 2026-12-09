@@ -122,3 +122,25 @@
   outline: 2px solid var(--face-focus-ring);
   outline-offset: 2px;
 }
+
+/* the home page's gallery: terminal windows rendered by scripts/gallery.sh, each in a light and a dark drawing: the
+   page shows the one of its theme. Three to a row on a wide screen, one on a phone. */
+.vp-doc .face-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin: 16px 0;
+  align-items: start;
+}
+.vp-doc .face-gallery figure { margin: 0; }
+.vp-doc .face-gallery figure p { margin: 0; }
+.vp-doc .face-gallery img { width: 100%; height: auto; }
+.vp-doc .face-gallery figcaption p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--vp-c-text-2);
+}
+.vp-doc .face-gallery .dark-only { display: none; }
+.dark .vp-doc .face-gallery .light-only { display: none; }
+.dark .vp-doc .face-gallery .dark-only { display: block; }

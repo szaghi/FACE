@@ -41,3 +41,36 @@ cmake -S . -B build
 cmake --build build
 cmake --install build
 ```
+
+## Option 3 — FoBiS
+
+With [FoBiS](https://github.com/szaghi/FoBiS), from a clone:
+
+```bash
+fobis build --mode face-static-gnu                          # lib/libface.a, the module in lib/mod
+fobis build --mode face-shared-gnu                          # lib/libface.so
+fobis build --mode tests-gnu && bash scripts/run_tests.sh   # the test programs
+```
+
+`fobis build --lmodes` lists the modes, the Intel ones (`face-static-intel`, `face-shared-intel`, `tests-intel`)
+included.
+
+**Standalone**: clone, build and install in one command:
+
+```bash
+fobis install szaghi/FACE --mode face-static-gnu
+fobis install szaghi/FACE --mode face-static-gnu --prefix /path/to/prefix
+```
+
+**As a project dependency**: declare FACE in your `fobos` and fetch it:
+
+```ini
+[dependencies]
+deps_dir = src/third_party
+FACE     = https://github.com/szaghi/FACE :: branch=master
+```
+
+```bash
+fobis fetch            # fetch and build
+fobis fetch --update   # re-fetch and rebuild
+```

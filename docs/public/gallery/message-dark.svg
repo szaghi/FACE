@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="234" viewBox="0 0 406 234" role="img" aria-label="colorize: a message">
+<title>colorize: a message</title>
+<rect x="0.5" y="0.5" width="405" height="233" rx="8" fill="#141820" stroke="#222831"/>
+<path d="M0.5 32V8.5a8 8 0 0 1 8-8h389a8 8 0 0 1 8 8V32z" fill="#0a0d11" stroke="#222831"/>
+<circle cx="18" cy="16" r="6" fill="#ff8a70"/><circle cx="38" cy="16" r="6" fill="#b5cc4a"/><circle cx="58" cy="16" r="6" fill="#e8b53e"/>
+<text x="203.0" y="21" text-anchor="middle" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#a9b1bb">colorize: a message</text>
+<rect x="43.2" y="101" width="42.0" height="19" fill="#101010"/>
+<text font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e8ecf0" xml:space="preserve">
+<tspan x="18" y="59" fill="#ff8a70">$</tspan><tspan x="26.4" y="59"> ./message</tspan>
+<tspan x="18.0" y="78" fill="#ff8a70">error:</tspan>
+<tspan x="68.4" y="78"> file not found!</tspan>
+<tspan x="18.0" y="97" fill="#7fb0ff">suggestion: check your configuration</tspan>
+<tspan x="18.0" y="116" fill="#2ef5c0">188</tspan>
+<tspan x="43.2" y="116" fill="#ffb000"> km/h</tspan>
+<tspan x="18.0" y="135" fill="#ff8a70">Hello</tspan>
+<tspan x="60.0" y="135" fill="#7fb0ff"> World</tspan>
+</text>
+<rect x="18.0" y="81" width="50.4" height="1" fill="#ff8a70"/>
+<rect x="60.0" y="138" width="50.4" height="1" fill="#7fb0ff"/>
+</svg>
